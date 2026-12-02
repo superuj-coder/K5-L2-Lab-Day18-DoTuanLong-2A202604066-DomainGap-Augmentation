@@ -1,0 +1,10 @@
+{
+  "note": "Giảm còn 100 ảnh synthetic để kiểm tra liệu miền mô phỏng có đang lấn át ảnh thật hay không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Thêm lật ngang với xác suất 50 phần trăm để tăng đa dạng vị trí mà không biến dạng vật thể.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

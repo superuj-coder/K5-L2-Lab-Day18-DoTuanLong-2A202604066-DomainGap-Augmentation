@@ -1,0 +1,10 @@
+{
+  "note": "Thêm mosaic để tăng đa dạng bố cục và kiểm tra tác động của phép ghép ảnh nâng cao.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "mosaic": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
